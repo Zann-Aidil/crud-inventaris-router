@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "author": "Fauzan Aidil Luthfi",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

@@ -35,4 +35,4 @@ npm run preview
 
 ## Lisensi
 
-Proyek ini menggunakan [Apache License 2.0](LICENSE).
+Proyek ini menggunakan [MIT License](LICENSE).
