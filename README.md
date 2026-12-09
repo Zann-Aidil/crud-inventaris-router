@@ -35,4 +35,4 @@ npm run preview
 
 ## Lisensi
 
-Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas `LICENSE` untuk rincian hak cipta Fauzan Aidil Luthfi (2026).
+Proyek ini menggunakan [Apache License 2.0](LICENSE).
